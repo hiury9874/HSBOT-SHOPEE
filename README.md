@@ -1,3 +1,4 @@
+<meta name="google-site-verification" content="-QUWb7vSWIwLT_pjzRG8bFIf2g0Ywr1P7oTYN7TkDTo" />
 # HSBOT-SHOPEE
 
 🤖 **HSBot Shopee** 🛒🔥
